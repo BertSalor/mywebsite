@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Salt — Wood-Fired Coastal Kitchen</title>
+<link rel="stylesheet" href="style.css">
+
+
+<header id="siteHeader">
+  <div class="wrap">
+    <div class="brand">EMBER <em>&amp;</em> SALT</div>
+    <nav class="links" id="navLinks">
+      <a href="#menu">Menu</a>
+      <a href="#chef">Our Chef</a>
+      <a href="#reserve">Reservations</a>
+      <a href="#location">Visit</a>
+      <a href="#reserve" class="nav-cta">Reserve a Table</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-photo"></div>
+  <div class="hero-scrim"></div>
+  <div class="ember-glow"></div>
+  <div id="sparkField"></div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow eyebrow">Wood-Fired Coastal Kitchen — Est. 2016</div>
+    <h1 class="hero-title">Cooked over fire,<br><em>set by the sea.</em></h1>
+    <p class="hero-sub">Live-hearth cooking, tide-fresh seafood, and a dining room that smells like citrus and oak smoke. Ember &amp; Salt is dinner the old, slow way.</p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn btn-primary">Reserve a Table →</a>
+      <a href="#menu" class="btn btn-ghost">View the Menu</a>
+    </div>
+  </div>
+
+  <div class="hero-meta">
+    <span class="line">41.9° N — HARBOR ROW</span>
+    <span class="line">DINNER NIGHTLY FROM 5PM</span>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-track" id="stripTrack">
+    <img src="assets/sweet1.jpg" alt="">
+    <img src="assets/sweet3.webp" alt="">
+    <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=500&q=75" alt="" aria-hidden="true">
+  </div>
+</div>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Tonight's Ticket</div>
+        <h2 class="section-title">A short menu, <em>Desert.</em></h2>
+      </div>
+      <p class="section-note">Everything touches the hearth — grilled, charred, smoked, or roasted in the coals. The menu changes with the boats and the season.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="reveal">
+        <div class="menu-cat-label">Small Plates</div>
+
+        <div class="menu-item">
+          <span class="name">Mini Donuts</span>
+          <span class="leader"></span>
+          <span class="price">3</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:20px; display:block;">Delicious</span>
+
+        <div class="menu-item">
+          <span class="name">Ice Cream</span>
+          <span class="leader"></span>
+          <span class="price">10/ea</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:20px; display:block;">Chocolate Ice Cream Flavor</span>
+
+        <div class="menu-item">
+          <span class="name">Mango Graham</span>
+          <span class="leader"></span>
+          <span class="price">50</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:0; display:block;">Graham Balls</span>
+      </div>
+
+      <div class="reveal">
+        <div class="menu-cat-label">From the Hearth</div>
+
+        <div class="menu-item">
+          <span class="name">Whole Grilled Branzino</span>
+          <span class="leader"></span>
+          <span class="price">34</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:20px; display:block;">preserved lemon, fennel, chili crisp</span>
+
+        <div class="menu-item">
+          <span class="name">Dry-Aged Ribeye</span>
+          <span class="leader"></span>
+          <span class="price">54</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:20px; display:block;">bone marrow butter, charred scallion</span>
+
+        <div class="menu-item">
+          <span class="name">Smoked Half Chicken</span>
+          <span class="leader"></span>
+          <span class="price">28</span>
+        </div>
+        <span class="desc" style="margin-top:-14px; margin-bottom:0; display:block;">calabrian honey glaze, herb jus</span>
+      </div>
+    </div>
+
+    <div class="menu-full reveal">
+      <a href="#" class="btn btn-outline">See Full Menu &amp; Wine List</a>
+    </div>
+  </div>
+</section>
+
+<!-- CHEF -->
+<section class="section chef-section" id="chef">
+  <div class="wrap chef-grid">
+    <div class="chef-photo-wrap reveal">
+      <img class="chef-photo" src="assets/love.jpg" alt="Chef Marisol Reyes tending the hearth at Ember & Salt">
+      <div class="chef-tag">Since 2016 — Head Chef</div>
+    </div>
+    <div class="chef-copy reveal">
+      <div class="eyebrow">The Person Behind the Fire</div>
+      <h3 class="chef-name">Bert Conrad A. Salor,<br><em>keeper of the hearth.</em></h3>
+      <p>Marisol grew up in her grandmother's seaside kitchen, where the only stove was a pit dug into the sand and every meal started with driftwood and a match. That kitchen is the whole idea behind Ember &amp; Salt.</p>
+      <p>After a decade cooking in Lisbon and Baja, she came home to open a restaurant with no gas line at all — just one long hearth, a coal bed that never goes cold, and a menu that bends to whatever the fishing boats bring in that morning.</p>
+      <div class="chef-quote">"Fire doesn't lie to you. If the dish is good, it's because we paid attention."</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section class="section reserve-section" id="reserve">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Book a Table</div>
+        <h2 class="section-title">Save your <em>seat by the fire.</em></h2>
+      </div>
+      <p class="section-note">Tables are held for 15 minutes past reservation time. Parties of 7+, please call us directly.</p>
+    </div>
+
+    <div class="ticket reveal">
+      <div class="ticket-perf" aria-hidden="true"></div>
+
+      <form class="ticket-form" id="reserveForm" novalidate>
+        <div class="eyebrow">Reservation Ticket №</div>
+        <h3>Request a table</h3>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="resName">Name</label>
+            <input type="text" id="resName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="field">
+            <label for="resPhone">Phone</label>
+            <input type="tel" id="resPhone" name="phone" placeholder="(000) 000-0000" required>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="resDate">Date</label>
+            <input type="date" id="resDate" name="date" required>
+          </div>
+          <div class="field">
+            <label for="resTime">Time</label>
+            <select id="resTime" name="time" required>
+              <option value="">Select</option>
+              <option>5:00 PM</option>
+              <option>5:30 PM</option>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="resParty">Party Size</label>
+            <select id="resParty" name="party" required>
+              <option value="">Select</option>
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6 guests</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="resEmail">Email</label>
+            <input type="email" id="resEmail" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary ticket-submit">Confirm Reservation</button>
+        <div class="form-err" id="formErr"></div>
+      </form>
+
+      <div class="ticket-stub" id="ticketStub">
+        <div>
+          <div class="stub-label">Kitchen Copy</div>
+          <div class="stub-brand">EMBER &amp; SALT</div>
+        </div>
+        <div class="stub-rows" id="stubRows">
+          <div>DATE&nbsp;&nbsp;&nbsp;&nbsp;<b>— — —</b></div>
+          <div>TIME&nbsp;&nbsp;&nbsp;&nbsp;<b>— — —</b></div>
+          <div>PARTY&nbsp;&nbsp;&nbsp;<b>— — —</b></div>
+          <div>TABLE&nbsp;&nbsp;&nbsp;<b>Assigned on arrival</b></div>
+        </div>
+        <div class="stub-foot">HARBOR ROW, SEASIDE · PRESENT ON ARRIVAL</div>
+      </div>
+
+      <div class="confirm-panel" id="confirmPanel" style="grid-column:1/-1;">
+        <div class="num" id="confirmNum">TICKET #000000</div>
+        <h3>You're booked in.</h3>
+        <p>We've held your table. A confirmation just went to your email — see you by the fire.</p>
+        <button class="btn btn-outline" id="newResBtn" type="button">Make Another Reservation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section location-section" id="location">
+  <div class="wrap loc-grid">
+    <div class="loc-copy reveal">
+      <div class="eyebrow">Find the Hearth</div>
+      <h3 class="loc-title">On the harbor,<br>past the boat launch.</h3>
+      <div class="loc-details">
+        <div class="loc-item">
+          <span class="k">Facebook</span>
+          <span class="v">118 Harbor Row<br>Seaside, CA 93955</span>
+        </div>
+        <div class="loc-item">
+          <span class="k">Instagram</span>
+          <span class="v">Tue – Sun, 5:00 PM – 11:00 PM<br>Closed Mondays</span>
+        </div>
+        <div class="loc-item">
+          <span class="k">Contact</span>
+          <span class="v">09551053561<br>bertconrads@mail.com</span>
+        </div>
+        <div class="loc-item">
+          <span class="k">Tiktok</span>
+          <span class="v">Valet after 5PM, or the harbor lot two blocks north.</span>
+        </div>
+      </div>
+      <a href="#" class="btn btn-primary" style="margin-top:34px;">Get Directions →</a>
+    </div>
+
+    <div class="map-wrap reveal">
+      <svg viewBox="0 0 520 480" width="100%" height="auto" role="img" aria-label="Illustrated map showing Ember & Salt on Harbor Row near the waterfront">
+        <rect width="520" height="480" fill="#241a14"/>
+        <rect x="0" y="330" width="520" height="150" fill="#1a2a2e"/>
+        <path d="M0 330 Q90 300 180 336 T360 322 T520 340 V480 H0 Z" fill="#20343a"/>
+        <g stroke="#3a2c22" stroke-width="10" fill="none" opacity=".9">
+          <path d="M0 120 H520"/>
+          <path d="M0 210 H520"/>
+          <path d="M120 0 V480"/>
+          <path d="M300 0 V330"/>
+          <path d="M420 0 V330"/>
+        </g>
+        <g stroke="#4a3a2c" stroke-width="1.4" stroke-dasharray="2 6" fill="none" opacity=".8">
+          <path d="M0 120 H520"/>
+          <path d="M0 210 H520"/>
+          <path d="M120 0 V480"/>
+          <path d="M300 0 V330"/>
+          <path d="M420 0 V330"/>
+        </g>
+        <g fill="#2c2119" opacity=".9">
+          <rect x="20" y="20" width="80" height="80" rx="3"/>
+          <rect x="150" y="20" width="130" height="80" rx="3"/>
+          <rect x="330" y="20" width="70" height="80" rx="3"/>
+          <rect x="440" y="20" width="60" height="80" rx="3"/>
+          <rect x="20" y="140" width="80" height="50" rx="3"/>
+          <rect x="330" y="140" width="70" height="50" rx="3"/>
+          <rect x="440" y="140" width="60" height="50" rx="3"/>
+        </g>
+        <text x="60" y="250" fill="#6b5847" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1">SEAGULL AVE</text>
+        <text x="340" y="112" fill="#6b5847" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1" transform="rotate(90 340 112)">TIDE ST</text>
+        <text x="90" y="415" fill="#7d95a0" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="2">PACIFIC WATERFRONT</text>
+        <circle cx="205" cy="165" r="7" fill="#d9622b"/>
+        <path d="M205 133 C222 133 235 146 235 163 C235 186 205 214 205 214 C205 214 175 186 175 163 C175 146 188 133 205 133 Z" fill="#d9622b" stroke="#f2803f" stroke-width="1.5"/>
+        <circle cx="205" cy="163" r="9" fill="#1a130f"/>
+        <text x="205" y="240" fill="#f4ede1" font-family="Fraunces, serif" font-weight="600" font-size="16" text-anchor="middle">Ember &amp; Salt</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">EMBER &amp; SALT</div>
+        <p class="foot-note">118 Harbor Row, Seaside, CA — wood-fired coastal kitchen, open nightly except Mondays.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#menu">Menu</a>
+        <a href="#chef">Our Chef</a>
+        <a href="#reserve">Reservations</a>
+        <a href="#location">Visit</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Ember &amp; Salt</span>
+      <span>Site by the kitchen, not an agency.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Sticky header
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('solid', window.scrollY > 40);
+  });
+
+  // Mobile nav
+  const burger = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    burger.setAttribute('aria-expanded', false);
+  }));
+
+  // Reveal on scroll
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealEls = document.querySelectorAll('.reveal');
+  if (reduceMotion) {
+    revealEls.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  }
+
+  // Embers rising in hero
+  if (!reduceMotion) {
+    const field = document.getElementById('sparkField');
+    field.style.position = 'absolute';
+    field.style.inset = '0';
+    field.style.zIndex = '1';
+    field.style.pointerEvents = 'none';
+    for (let i = 0; i < 22; i++) {
+      const s = document.createElement('div');
+      s.className = 'ember-spark';
+      const size = 2 + Math.random() * 3;
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.left = (5 + Math.random() * 40) + '%';
+      s.style.bottom = (Math.random() * 20) + '%';
+      s.style.setProperty('--drift', (Math.random() * 60 - 30) + 'px');
+      s.style.animationDuration = (5 + Math.random() * 6) + 's';
+      s.style.animationDelay = (Math.random() * 8) + 's';
+      field.appendChild(s);
+    }
+  }
+
+  // Gallery strip duplicate handled inline in markup for seamless loop
+
+  // Reservation form
+  const form = document.getElementById('reserveForm');
+  const errBox = document.getElementById('formErr');
+  const stubRows = document.getElementById('stubRows');
+  const ticket = document.querySelector('.ticket');
+  const confirmPanel = document.getElementById('confirmPanel');
+  const confirmNum = document.getElementById('confirmNum');
+  const newResBtn = document.getElementById('newResBtn');
+
+  // live-update stub as fields fill in
+  function updateStub(){
+    const date = document.getElementById('resDate').value;
+    const time = document.getElementById('resTime').value;
+    const party = document.getElementById('resParty').value;
+    stubRows.innerHTML = `
+      <div>DATE&nbsp;&nbsp;&nbsp;&nbsp;<b>${date ? new Date(date + 'T00:00:00').toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}) : '— — —'}</b></div>
+      <div>TIME&nbsp;&nbsp;&nbsp;&nbsp;<b>${time || '— — —'}</b></div>
+      <div>PARTY&nbsp;&nbsp;&nbsp;<b>${party || '— — —'}</b></div>
+      <div>TABLE&nbsp;&nbsp;&nbsp;<b>Assigned on arrival</b></div>
+    `;
+  }
+  ['resDate','resTime','resParty'].forEach(id => {
+    document.getElementById(id).addEventListener('input', updateStub);
+    document.getElementById(id).addEventListener('change', updateStub);
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    errBox.textContent = '';
+
+    const data = new FormData(form);
+    const date = data.get('date');
+    const phone = data.get('phone').trim();
+
+    if (date) {
+      const chosen = new Date(date + 'T00:00:00');
+      const today = new Date(); today.setHours(0,0,0,0);
+      if (chosen < today) {
+        errBox.textContent = 'Please choose a date from today onward.';
+        return;
+      }
+    }
+    if (phone.replace(/\D/g,'').length < 7) {
+      errBox.textContent = 'Please enter a valid phone number.';
+      return;
+    }
+
+    // "submit" — simulate confirmation
+    const ticketNum = Math.floor(100000 + Math.random() * 900000);
+    confirmNum.textContent = 'TICKET #' + ticketNum;
+    ticket.querySelectorAll('.ticket-form, .ticket-stub, .ticket-perf').forEach(el => el.style.display = 'none');
+    confirmPanel.classList.add('show');
+  });
+
+  newResBtn.addEventListener('click', function(){
+    form.reset();
+    updateStub();
+    errBox.textContent = '';
+    confirmPanel.classList.remove('show');
+    document.querySelectorAll('.ticket-form, .ticket-stub, .ticket-perf').forEach(el => el.style.display = '');
+  });
+
+  // set min date to today
+  document.getElementById('resDate').min = new Date().toISOString().split('T')[0];
+</script>
+
+</body>
+</html>
